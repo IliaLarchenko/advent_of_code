@@ -1,0 +1,1 @@
+Solutions for [Advent of code 2026](https://adventofcode.com/2026).
